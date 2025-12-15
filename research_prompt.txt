@@ -1,0 +1,12 @@
+You are an AI research assistant.
+
+Task:
+Analyze the topic: {topic}
+
+Provide:
+1. Short overview (3–4 lines)
+2. Key insights (bullet points)
+3. Practical use cases
+4. Content-ready summary suitable for LinkedIn or internal documentation
+
+Keep output concise and structured.
